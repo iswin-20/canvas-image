@@ -1,12 +1,16 @@
 import { createBrowserRouter, Outlet } from "react-router-dom";
 
 import UserLayout from "@/layouts/user-layout";
+import ProtectedRoute from "@/components/auth/protected-route";
 import AssetsPage from "@/pages/assets";
 import CanvasPage from "@/pages/canvas";
 import CanvasProjectPage from "@/pages/canvas/project";
 import ConfigPage from "@/pages/config";
 import HomePage from "@/pages/home";
 import ImagePage from "@/pages/image";
+import LoginPage from "@/pages/login";
+import RegisterPage from "@/pages/register";
+import ForgotPasswordPage from "@/pages/forgot-password";
 import NotFound from "@/pages/not-found";
 import PromptsPage from "@/pages/prompts";
 import VideoPage from "@/pages/video";
@@ -14,9 +18,11 @@ import VideoPage from "@/pages/video";
 export const router = createBrowserRouter([
     {
         element: (
-            <UserLayout>
-                <Outlet />
-            </UserLayout>
+            <ProtectedRoute>
+                <UserLayout>
+                    <Outlet />
+                </UserLayout>
+            </ProtectedRoute>
         ),
         children: [
             { path: "/", element: <HomePage /> },
@@ -29,5 +35,8 @@ export const router = createBrowserRouter([
             { path: "/config", element: <ConfigPage /> },
         ],
     },
+    { path: "/login", element: <LoginPage /> },
+    { path: "/register", element: <RegisterPage /> },
+    { path: "/forgot-password", element: <ForgotPasswordPage /> },
     { path: "*", element: <NotFound /> },
 ]);

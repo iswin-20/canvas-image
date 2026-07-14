@@ -1,0 +1,16 @@
+[Unit]
+Description=Infinite Canvas Auth Server
+After=network.target
+
+[Service]
+Type=simple
+User=agentuser
+WorkingDirectory=/home/agentuser/image-canvas/server
+Environment=PORT=3006
+Environment="SMTP_PASS=wzsy zijz seud qnol"
+ExecStart=/usr/bin/node index.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

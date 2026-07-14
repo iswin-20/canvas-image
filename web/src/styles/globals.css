@@ -466,6 +466,24 @@
     }
 }
 
+.auth-input.ant-input,
+.auth-input.ant-input-affix-wrapper {
+    background: rgba(255, 255, 255, 0.06) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border-radius: 10px !important;
+}
+.auth-input.ant-input::placeholder,
+.auth-input.ant-input-affix-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.3) !important;
+}
+.auth-input.ant-input-affix-wrapper .ant-input {
+    background: transparent !important;
+}
+.auth-input.ant-input-affix-wrapper .ant-input-password-icon {
+    color: rgba(255, 255, 255, 0.3) !important;
+}
+
 ::view-transition-old(root),
 ::view-transition-new(root) {
     animation: none;

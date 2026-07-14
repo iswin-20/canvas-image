@@ -5,6 +5,10 @@
 <h1 align="center">无限画布 (infinite-canvas)</h1>
 
 <p align="center">
+  <em>基于 <a href="https://github.com/basketikun/infinite-canvas">basketikun/infinite-canvas</a> 的二创版本 · 集成 <a href="https://github.com/freestylefly/awesome-gpt-image-2">awesome-gpt-image-2</a> 提示词库（511 条精选案例）</em>
+</p>
+
+<p align="center">
   <a href="https://linux.do/"><img src="https://img.shields.io/badge/Linux.do-Community-2b6de8?style=flat-square" alt="Linux.do"></a>
   <a href="https://render.com/deploy?repo=https://github.com/basketikun/infinite-canvas"><img src="https://img.shields.io/badge/Render-Deploy-46e3b7?style=flat-square&logo=render&logoColor=111111" alt="Deploy to Render"></a>
   <a href="https://github.com/basketikun/infinite-canvas"><img src="https://img.shields.io/github/stars/basketikun/infinite-canvas?style=flat-square&logo=github" alt="GitHub stars"></a>
